@@ -1,0 +1,53 @@
+CRITICAL - 2025-01-16 05:20:10 --> CodeIgniter\HTTP\Exceptions\HTTPException: Failed to parse JSON string. Error: Syntax error
+[Method: POST, Route: API/LoginOTP]
+in SYSTEMPATH/HTTP/IncomingRequest.php on line 537.
+ 1 SYSTEMPATH/HTTP/IncomingRequest.php(537): CodeIgniter\HTTP\Exceptions\HTTPException::forInvalidJSON()
+ 2 SYSTEMPATH/HTTP/IncomingRequest.php(557): CodeIgniter\HTTP\IncomingRequest->getJSON()
+ 3 SYSTEMPATH/HTTP/IncomingRequest.php(505): CodeIgniter\HTTP\IncomingRequest->getJsonVar()
+ 4 APPPATH/Controllers/API.php(35): CodeIgniter\HTTP\IncomingRequest->getVar()
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\API->LoginOTP()
+ 6 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 8 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+10 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-01-16 05:20:13 --> CodeIgniter\HTTP\Exceptions\HTTPException: Failed to parse JSON string. Error: Syntax error
+[Method: POST, Route: API/LoginOTP]
+in SYSTEMPATH/HTTP/IncomingRequest.php on line 537.
+ 1 SYSTEMPATH/HTTP/IncomingRequest.php(537): CodeIgniter\HTTP\Exceptions\HTTPException::forInvalidJSON()
+ 2 SYSTEMPATH/HTTP/IncomingRequest.php(557): CodeIgniter\HTTP\IncomingRequest->getJSON()
+ 3 SYSTEMPATH/HTTP/IncomingRequest.php(505): CodeIgniter\HTTP\IncomingRequest->getJsonVar()
+ 4 APPPATH/Controllers/API.php(35): CodeIgniter\HTTP\IncomingRequest->getVar()
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\API->LoginOTP()
+ 6 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 8 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+10 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-01-16 11:20:21 --> Error: Cannot access protected property CodeIgniter\HTTP\IncomingRequest::$uri
+[Method: POST, Route: Admin/View_payment_dtl]
+in APPPATH/Controllers/Admin.php on line 2745.
+ 1 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl()
+ 2 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 4 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 6 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-01-16 11:20:27 --> Error: Cannot access protected property CodeIgniter\HTTP\IncomingRequest::$uri
+[Method: GET, Route: Admin/View_payment_dtl/28]
+in APPPATH/Controllers/Admin.php on line 2745.
+ 1 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl()
+ 2 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 4 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 6 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-01-16 11:20:32 --> Error: Cannot access protected property CodeIgniter\HTTP\IncomingRequest::$uri
+[Method: GET, Route: Admin/View_payment_dtl/28]
+in APPPATH/Controllers/Admin.php on line 2745.
+ 1 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl()
+ 2 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 4 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 6 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()

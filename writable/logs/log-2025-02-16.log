@@ -1,0 +1,616 @@
+CRITICAL - 2025-02-16 10:33:21 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 10:36:06 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 10:41:43 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 10:55:26 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 11:29:04 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 11:30:26 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 11:33:01 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 11:33:43 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 11:34:40 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 11:37:53 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 11:40:24 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 11:45:56 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 11:47:18 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 11:47:47 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 11:48:15 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 11:50:40 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 11:52:35 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 11:53:03 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 11:53:21 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 11:54:48 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 11:56:35 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 11:57:00 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 11:57:43 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 11:57:51 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 11:58:04 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 11:59:03 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 12:04:09 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 12:05:19 --> ErrorException: Undefined variable $product
+[Method: GET, Route: admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 12:06:46 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 12:07:08 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 12:07:39 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 12:08:10 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 12:08:23 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 12:08:41 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 12:08:56 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 12:10:48 --> ErrorException: Undefined variable $product
+[Method: GET, Route: admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 12:11:13 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 12:11:28 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 12:12:30 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 12:12:46 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 12:13:09 --> ErrorException: Undefined variable $product
+[Method: GET, Route: admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 12:14:24 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 12:14:37 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-02-16 12:15:32 --> ErrorException: Undefined variable $product
+[Method: GET, Route: Admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2041): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()

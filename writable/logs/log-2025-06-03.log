@@ -1,0 +1,56 @@
+CRITICAL - 2025-06-03 00:36:50 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-06-03 00:38:14 --> ErrorException: A non-numeric value encountered
+[Method: GET, Route: Admin/View_payment_dtl/70]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'A non-numeric value encountered', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('70')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-06-03 00:38:53 --> ErrorException: A non-numeric value encountered
+[Method: GET, Route: Admin/View_payment_dtl/70]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'A non-numeric value encountered', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('70')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-06-03 00:39:27 --> ErrorException: A non-numeric value encountered
+[Method: GET, Route: Admin/View_payment_dtl/70]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'A non-numeric value encountered', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('70')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

@@ -1,0 +1,164 @@
+ERROR - 2025-07-12 04:07:45 --> mysqli_sql_exception: Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb4_general_ci,COERCIBLE) for operation 'like' in /home1/syfle1wo/sobhamart.com/system/Database/MySQLi/Connection.php:308
+Stack trace:
+#0 /home1/syfle1wo/sobhamart.com/system/Database/MySQLi/Connection.php(308): mysqli->query('SELECT `product...', 0)
+#1 /home1/syfle1wo/sobhamart.com/system/Database/BaseConnection.php(722): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `product...')
+#2 /home1/syfle1wo/sobhamart.com/system/Database/BaseConnection.php(636): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `product...')
+#3 /home1/syfle1wo/sobhamart.com/system/Database/BaseBuilder.php(1629): CodeIgniter\Database\BaseConnection->query('SELECT `product...', Array, false)
+#4 /home1/syfle1wo/sobhamart.com/app/Models/ApiModal.php(94): CodeIgniter\Database\BaseBuilder->get()
+#5 /home1/syfle1wo/sobhamart.com/app/Controllers/API.php(682): App\Models\ApiModal->search_data('\xF0\x9F\x99\x83')
+#6 /home1/syfle1wo/sobhamart.com/system/CodeIgniter.php(933): App\Controllers\API->search()
+#7 /home1/syfle1wo/sobhamart.com/system/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\API))
+#8 /home1/syfle1wo/sobhamart.com/system/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home1/syfle1wo/sobhamart.com/system/Boot.php(312): CodeIgniter\CodeIgniter->run()
+#10 /home1/syfle1wo/sobhamart.com/system/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 /home1/syfle1wo/sobhamart.com/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-07-12 04:07:45 --> CodeIgniter\Database\Exceptions\DatabaseException: Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb4_general_ci,COERCIBLE) for operation 'like'
+[Method: POST, Route: API/search]
+in SYSTEMPATH/Database/BaseConnection.php on line 676.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(1629): CodeIgniter\Database\BaseConnection->query('SELECT `product`.*
+FROM `product`
+WHERE `product`.`status` = :product.status:
+AND  `product`.`product_name` LIKE :product.product_name: ESCAPE \'!\'
+AND product.product_id IN (SELECT `product_id`
+FROM `product_category`
+JOIN `category` ON `product_category`.`category_id` = `category`.`cat_id`
+WHERE `category`.`status` = 1
+GROUP BY `product_category`.`product_id`
+HAVING COUNT(category.cat_id) = (SELECT COUNT(category.cat_id) 
+                                                 FROM product_category 
+                                                 JOIN category ON product_category.category_id = category.cat_id 
+                                                 WHERE product_category.product_id = product.product_id))', [...], false)
+ 2 APPPATH/Models/ApiModal.php(94): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH/Controllers/API.php(682): App\Models\ApiModal->search_data('🙃')
+ 4 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\API->search()
+ 5 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\API))
+ 6 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-12 04:07:45 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb4_general_ci,COERCIBLE) for operation 'like'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 313.
+ 1 SYSTEMPATH/Database/BaseConnection.php(722): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `product`.*
+FROM `product`
+WHERE `product`.`status` = 1
+AND  `product`.`product_name` LIKE \'%🙃%\' ESCAPE \'!\'
+AND product.product_id IN (SELECT `product_id`
+FROM `product_category`
+JOIN `category` ON `product_category`.`category_id` = `category`.`cat_id`
+WHERE `category`.`status` = 1
+GROUP BY `product_category`.`product_id`
+HAVING COUNT(category.cat_id) = (SELECT COUNT(category.cat_id) 
+                                                 FROM product_category 
+                                                 JOIN category ON product_category.category_id = category.cat_id 
+                                                 WHERE product_category.product_id = product.product_id))')
+ 2 SYSTEMPATH/Database/BaseConnection.php(636): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `product`.*
+FROM `product`
+WHERE `product`.`status` = 1
+AND  `product`.`product_name` LIKE \'%🙃%\' ESCAPE \'!\'
+AND product.product_id IN (SELECT `product_id`
+FROM `product_category`
+JOIN `category` ON `product_category`.`category_id` = `category`.`cat_id`
+WHERE `category`.`status` = 1
+GROUP BY `product_category`.`product_id`
+HAVING COUNT(category.cat_id) = (SELECT COUNT(category.cat_id) 
+                                                 FROM product_category 
+                                                 JOIN category ON product_category.category_id = category.cat_id 
+                                                 WHERE product_category.product_id = product.product_id))')
+ 3 SYSTEMPATH/Database/BaseBuilder.php(1629): CodeIgniter\Database\BaseConnection->query('SELECT `product`.*
+FROM `product`
+WHERE `product`.`status` = :product.status:
+AND  `product`.`product_name` LIKE :product.product_name: ESCAPE \'!\'
+AND product.product_id IN (SELECT `product_id`
+FROM `product_category`
+JOIN `category` ON `product_category`.`category_id` = `category`.`cat_id`
+WHERE `category`.`status` = 1
+GROUP BY `product_category`.`product_id`
+HAVING COUNT(category.cat_id) = (SELECT COUNT(category.cat_id) 
+                                                 FROM product_category 
+                                                 JOIN category ON product_category.category_id = category.cat_id 
+                                                 WHERE product_category.product_id = product.product_id))', [...], false)
+ 4 APPPATH/Models/ApiModal.php(94): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH/Controllers/API.php(682): App\Models\ApiModal->search_data('🙃')
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\API->search()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\API))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-12 04:07:45 --> [Caused by] mysqli_sql_exception: Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb4_general_ci,COERCIBLE) for operation 'like'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 308.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(308): mysqli->query('SELECT `product`.*
+FROM `product`
+WHERE `product`.`status` = 1
+AND  `product`.`product_name` LIKE \'%🙃%\' ESCAPE \'!\'
+AND product.product_id IN (SELECT `product_id`
+FROM `product_category`
+JOIN `category` ON `product_category`.`category_id` = `category`.`cat_id`
+WHERE `category`.`status` = 1
+GROUP BY `product_category`.`product_id`
+HAVING COUNT(category.cat_id) = (SELECT COUNT(category.cat_id) 
+                                                 FROM product_category 
+                                                 JOIN category ON product_category.category_id = category.cat_id 
+                                                 WHERE product_category.product_id = product.product_id))', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(722): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `product`.*
+FROM `product`
+WHERE `product`.`status` = 1
+AND  `product`.`product_name` LIKE \'%🙃%\' ESCAPE \'!\'
+AND product.product_id IN (SELECT `product_id`
+FROM `product_category`
+JOIN `category` ON `product_category`.`category_id` = `category`.`cat_id`
+WHERE `category`.`status` = 1
+GROUP BY `product_category`.`product_id`
+HAVING COUNT(category.cat_id) = (SELECT COUNT(category.cat_id) 
+                                                 FROM product_category 
+                                                 JOIN category ON product_category.category_id = category.cat_id 
+                                                 WHERE product_category.product_id = product.product_id))')
+ 3 SYSTEMPATH/Database/BaseConnection.php(636): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `product`.*
+FROM `product`
+WHERE `product`.`status` = 1
+AND  `product`.`product_name` LIKE \'%🙃%\' ESCAPE \'!\'
+AND product.product_id IN (SELECT `product_id`
+FROM `product_category`
+JOIN `category` ON `product_category`.`category_id` = `category`.`cat_id`
+WHERE `category`.`status` = 1
+GROUP BY `product_category`.`product_id`
+HAVING COUNT(category.cat_id) = (SELECT COUNT(category.cat_id) 
+                                                 FROM product_category 
+                                                 JOIN category ON product_category.category_id = category.cat_id 
+                                                 WHERE product_category.product_id = product.product_id))')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1629): CodeIgniter\Database\BaseConnection->query('SELECT `product`.*
+FROM `product`
+WHERE `product`.`status` = :product.status:
+AND  `product`.`product_name` LIKE :product.product_name: ESCAPE \'!\'
+AND product.product_id IN (SELECT `product_id`
+FROM `product_category`
+JOIN `category` ON `product_category`.`category_id` = `category`.`cat_id`
+WHERE `category`.`status` = 1
+GROUP BY `product_category`.`product_id`
+HAVING COUNT(category.cat_id) = (SELECT COUNT(category.cat_id) 
+                                                 FROM product_category 
+                                                 JOIN category ON product_category.category_id = category.cat_id 
+                                                 WHERE product_category.product_id = product.product_id))', [...], false)
+ 5 APPPATH/Models/ApiModal.php(94): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH/Controllers/API.php(682): App\Models\ApiModal->search_data('🙃')
+ 7 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\API->search()
+ 8 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\API))
+ 9 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-12 22:57:16 --> ErrorException: Undefined variable $product
+[Method: GET, Route: admin/Edit_product/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_Product_vw.php on line 83.
+ 1 APPPATH/Views/admin/edit_Product_vw.php(83): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $product', '/home1/syfle1wo/sobhamart.com/app/Views/admin/edit_Product_vw.php', 83)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/edit_Product_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/edit_Product_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2041): view('admin/edit_Product_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_product('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

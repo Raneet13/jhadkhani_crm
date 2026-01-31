@@ -1,0 +1,28 @@
+CRITICAL - 2025-03-30 19:48:54 --> ErrorException: Undefined variable $singleData
+[Method: GET, Route: admin/Edit_cms/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_cms_vw.php on line 19.
+ 1 APPPATH/Views/admin/edit_cms_vw.php(19): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_cms_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(1121): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_cms()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-03-30 19:49:41 --> ErrorException: Undefined variable $singleData
+[Method: GET, Route: admin/Edit_cms/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/edit_cms_vw.php on line 19.
+ 1 APPPATH/Views/admin/edit_cms_vw.php(19): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/edit_cms_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(1121): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Edit_cms()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()

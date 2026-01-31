@@ -1,0 +1,116 @@
+ERROR - 2024-12-21 11:45:06 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'sobhamar_shop'@'localhost' (using password: YES) in /home2/collesgr/sobhamart.com/system/Database/MySQLi/Connection.php:186
+Stack trace:
+#0 /home2/collesgr/sobhamart.com/system/Database/MySQLi/Connection.php(186): mysqli->real_connect('localhost', 'sobhamar_shop', Object(SensitiveParameterValue), 'sobhamar_shop', 3306, '', 0)
+#1 /home2/collesgr/sobhamart.com/system/Database/BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 /home2/collesgr/sobhamart.com/system/Database/BaseConnection.php(604): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home2/collesgr/sobhamart.com/system/Database/BaseBuilder.php(1629): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /home2/collesgr/sobhamart.com/app/Models/UserModel.php(15): CodeIgniter\Database\BaseBuilder->get()
+#5 /home2/collesgr/sobhamart.com/app/Controllers/Home.php(24): App\Models\UserModel->Settingdata()
+#6 /home2/collesgr/sobhamart.com/system/CodeIgniter.php(933): App\Controllers\Home->index()
+#7 /home2/collesgr/sobhamart.com/system/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 /home2/collesgr/sobhamart.com/system/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home2/collesgr/sobhamart.com/system/Boot.php(312): CodeIgniter\CodeIgniter->run()
+#10 /home2/collesgr/sobhamart.com/system/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 /home2/collesgr/sobhamart.com/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in /home2/collesgr/sobhamart.com/system/Database/MySQLi/Connection.php:231
+Stack trace:
+#0 /home2/collesgr/sobhamart.com/system/Database/BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 /home2/collesgr/sobhamart.com/system/Database/BaseConnection.php(604): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home2/collesgr/sobhamart.com/system/Database/BaseBuilder.php(1629): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 /home2/collesgr/sobhamart.com/app/Models/UserModel.php(15): CodeIgniter\Database\BaseBuilder->get()
+#4 /home2/collesgr/sobhamart.com/app/Controllers/Home.php(24): App\Models\UserModel->Settingdata()
+#5 /home2/collesgr/sobhamart.com/system/CodeIgniter.php(933): App\Controllers\Home->index()
+#6 /home2/collesgr/sobhamart.com/system/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 /home2/collesgr/sobhamart.com/system/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home2/collesgr/sobhamart.com/system/Boot.php(312): CodeIgniter\CodeIgniter->run()
+#9 /home2/collesgr/sobhamart.com/system/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 /home2/collesgr/sobhamart.com/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2024-12-21 11:45:06 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH/Database/BaseConnection.php on line 457.
+ 1 SYSTEMPATH/Database/BaseConnection.php(604): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1629): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `settingg`
+WHERE `settingg_id` = :settingg_id:', [...], false)
+ 3 APPPATH/Models/UserModel.php(15): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH/Controllers/Home.php(24): App\Models\UserModel->Settingdata()
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Home->index()
+ 6 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-12-21 11:50:35 --> mysqli_sql_exception: Table 'collesgr_sobhamart.settingg' doesn't exist in /home2/collesgr/sobhamart.com/system/Database/MySQLi/Connection.php:308
+Stack trace:
+#0 /home2/collesgr/sobhamart.com/system/Database/MySQLi/Connection.php(308): mysqli->query('SELECT *\nFROM `...', 0)
+#1 /home2/collesgr/sobhamart.com/system/Database/BaseConnection.php(722): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /home2/collesgr/sobhamart.com/system/Database/BaseConnection.php(636): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /home2/collesgr/sobhamart.com/system/Database/BaseBuilder.php(1629): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /home2/collesgr/sobhamart.com/app/Models/UserModel.php(15): CodeIgniter\Database\BaseBuilder->get()
+#5 /home2/collesgr/sobhamart.com/app/Controllers/Home.php(24): App\Models\UserModel->Settingdata()
+#6 /home2/collesgr/sobhamart.com/system/CodeIgniter.php(933): App\Controllers\Home->index()
+#7 /home2/collesgr/sobhamart.com/system/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 /home2/collesgr/sobhamart.com/system/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home2/collesgr/sobhamart.com/system/Boot.php(312): CodeIgniter\CodeIgniter->run()
+#10 /home2/collesgr/sobhamart.com/system/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 /home2/collesgr/sobhamart.com/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2024-12-21 11:50:35 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'collesgr_sobhamart.settingg' doesn't exist
+[Method: GET, Route: /]
+in SYSTEMPATH/Database/BaseConnection.php on line 676.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(1629): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `settingg`
+WHERE `settingg_id` = :settingg_id:', [...], false)
+ 2 APPPATH/Models/UserModel.php(15): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH/Controllers/Home.php(24): App\Models\UserModel->Settingdata()
+ 4 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Home->index()
+ 5 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-21 11:50:35 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'collesgr_sobhamart.settingg' doesn't exist
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 313.
+ 1 SYSTEMPATH/Database/BaseConnection.php(722): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `settingg`
+WHERE `settingg_id` = 1')
+ 2 SYSTEMPATH/Database/BaseConnection.php(636): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `settingg`
+WHERE `settingg_id` = 1')
+ 3 SYSTEMPATH/Database/BaseBuilder.php(1629): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `settingg`
+WHERE `settingg_id` = :settingg_id:', [...], false)
+ 4 APPPATH/Models/UserModel.php(15): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH/Controllers/Home.php(24): App\Models\UserModel->Settingdata()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Home->index()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-21 11:50:35 --> [Caused by] mysqli_sql_exception: Table 'collesgr_sobhamart.settingg' doesn't exist
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 308.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(308): mysqli->query('SELECT *
+FROM `settingg`
+WHERE `settingg_id` = 1', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(722): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `settingg`
+WHERE `settingg_id` = 1')
+ 3 SYSTEMPATH/Database/BaseConnection.php(636): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `settingg`
+WHERE `settingg_id` = 1')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1629): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `settingg`
+WHERE `settingg_id` = :settingg_id:', [...], false)
+ 5 APPPATH/Models/UserModel.php(15): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH/Controllers/Home.php(24): App\Models\UserModel->Settingdata()
+ 7 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

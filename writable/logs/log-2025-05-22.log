@@ -1,0 +1,2012 @@
+CRITICAL - 2025-05-22 00:05:18 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2796): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-05-22 00:08:08 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2796): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-05-22 05:01:18 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2796): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-05-22 05:11:36 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2796): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-05-22 05:14:08 --> ErrorException: Undefined variable $cust_id
+[Method: GET, Route: admin/Order]
+in APPPATH/Views/admin/order_vw.php on line 26.
+ 1 APPPATH/Views/admin/order_vw.php(26): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/order_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2352): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Order()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-05-22 05:14:22 --> ErrorException: Undefined variable $cust_id
+[Method: GET, Route: admin/Order]
+in APPPATH/Views/admin/order_vw.php on line 26.
+ 1 APPPATH/Views/admin/order_vw.php(26): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/order_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2352): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Order()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-05-22 05:14:24 --> ErrorException: Undefined variable $cust_id
+[Method: GET, Route: admin/Order]
+in APPPATH/Views/admin/order_vw.php on line 26.
+ 1 APPPATH/Views/admin/order_vw.php(26): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/order_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2352): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Order()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-05-22 05:14:32 --> ErrorException: Undefined variable $cust_id
+[Method: GET, Route: admin/Order]
+in APPPATH/Views/admin/order_vw.php on line 26.
+ 1 APPPATH/Views/admin/order_vw.php(26): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/order_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2352): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Order()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-05-22 05:14:58 --> ErrorException: Undefined variable $cust_id
+[Method: GET, Route: admin/Order]
+in APPPATH/Views/admin/order_vw.php on line 26.
+ 1 APPPATH/Views/admin/order_vw.php(26): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/order_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2352): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Order()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-05-22 05:15:06 --> ErrorException: Undefined variable $cust_id
+[Method: GET, Route: admin/Order]
+in APPPATH/Views/admin/order_vw.php on line 23.
+ 1 APPPATH/Views/admin/order_vw.php(23): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/order_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2352): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Order()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-05-22 05:17:17 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2796): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-05-22 05:24:27 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2803): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-05-22 05:26:15 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2803): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-05-22 05:31:47 --> ErrorException: Undefined property: stdClass::$cutomer_name
+[Method: GET, Route: Admin/Order]
+in APPPATH/Views/admin/order_vw.php on line 146.
+ 1 APPPATH/Views/admin/order_vw.php(146): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/order_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2360): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Order()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-05-22 05:33:29 --> ErrorException: Undefined property: stdClass::$cutomer_name
+[Method: GET, Route: Admin/Order]
+in APPPATH/Views/admin/order_vw.php on line 146.
+ 1 APPPATH/Views/admin/order_vw.php(146): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/order_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2356): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Order()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-05-22 05:33:30 --> ErrorException: Undefined property: stdClass::$cutomer_name
+[Method: GET, Route: Admin/Order]
+in APPPATH/Views/admin/order_vw.php on line 146.
+ 1 APPPATH/Views/admin/order_vw.php(146): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/order_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2356): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Order()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-05-22 05:34:25 --> ErrorException: Undefined property: stdClass::$cutomer_name
+[Method: GET, Route: Admin/Order]
+in APPPATH/Views/admin/order_vw.php on line 146.
+ 1 APPPATH/Views/admin/order_vw.php(146): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/order_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2356): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Order()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-05-22 05:37:06 --> ErrorException: Cannot redeclare App\Models\AdminModel::orderdtl()
+[Method: GET, Route: Admin/Order]
+in APPPATH/Models/AdminModel.php on line 378.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-22 05:37:07 --> ErrorException: Cannot redeclare App\Models\AdminModel::orderdtl()
+[Method: GET, Route: Admin/Order]
+in APPPATH/Models/AdminModel.php on line 378.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-22 05:37:14 --> ErrorException: Cannot redeclare App\Models\AdminModel::orderdtl()
+[Method: GET, Route: Admin/Order]
+in APPPATH/Models/AdminModel.php on line 378.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-22 05:37:18 --> ErrorException: Cannot redeclare App\Models\AdminModel::orderdtl()
+[Method: GET, Route: Admin/Order]
+in APPPATH/Models/AdminModel.php on line 378.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-22 05:44:55 --> ErrorException: Undefined variable $status
+[Method: GET, Route: Admin/Order]
+in APPPATH/Views/admin/order_vw.php on line 29.
+ 1 APPPATH/Views/admin/order_vw.php(29): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/order_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2356): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Order()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-05-22 05:44:57 --> ErrorException: Undefined variable $status
+[Method: GET, Route: Admin/Order]
+in APPPATH/Views/admin/order_vw.php on line 29.
+ 1 APPPATH/Views/admin/order_vw.php(29): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/home/u929406983/domains/sobhamart.com/public_html/app/Views/admin/order_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(2356): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->Order()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-05-22 10:14:00 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 10:14:17 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 10:14:24 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/69]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('69')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 10:18:10 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 10:18:31 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 10:18:55 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 10:24:19 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 10:28:17 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 10:38:35 --> Error: Call to a member function table() on null
+[Method: CLI, Route: cron:myjob]
+in APPPATH/Commands/MyCronJob.php on line 17.
+ 1 SYSTEMPATH/CLI/Commands.php(70): App\Commands\MyCronJob->run([])
+ 2 SYSTEMPATH/CLI/Console.php(48): CodeIgniter\CLI\Commands->run('cron:myjob', [])
+ 3 SYSTEMPATH/Boot.php(338): CodeIgniter\CLI\Console->run()
+ 4 SYSTEMPATH/Boot.php(104): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+ 5 ROOTPATH/spark(84): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+CRITICAL - 2025-05-22 10:41:19 --> Error: Class "App\Commands\AdminModel" not found
+[Method: CLI, Route: cron:myjob]
+in APPPATH/Commands/MyCronJob.php on line 20.
+ 1 SYSTEMPATH/CLI/Commands.php(126): App\Commands\MyCronJob->__construct(Object(CodeIgniter\Log\Logger), Object(CodeIgniter\CLI\Commands))
+ 2 SYSTEMPATH/CLI/Commands.php(49): CodeIgniter\CLI\Commands->discoverCommands()
+ 3 SYSTEMPATH/Config/Services.php(176): CodeIgniter\CLI\Commands->__construct()
+ 4 SYSTEMPATH/Config/BaseService.php(311): CodeIgniter\Config\Services::commands(false)
+ 5 SYSTEMPATH/Config/BaseService.php(250): CodeIgniter\Config\BaseService::__callStatic('commands', [...])
+ 6 SYSTEMPATH/Config/Services.php(173): CodeIgniter\Config\BaseService::getSharedInstance('commands')
+ 7 SYSTEMPATH/Config/BaseService.php(320): CodeIgniter\Config\Services::commands()
+ 8 SYSTEMPATH/CLI/Console.php(43): CodeIgniter\Config\BaseService::__callStatic('commands', [])
+ 9 SYSTEMPATH/Boot.php(338): CodeIgniter\CLI\Console->run()
+10 SYSTEMPATH/Boot.php(104): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+11 ROOTPATH/spark(84): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+CRITICAL - 2025-05-22 10:42:06 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 10:45:07 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 10:45:09 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 10:47:06 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 10:47:08 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 10:47:10 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 10:47:12 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 10:47:15 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 10:47:44 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 10:47:49 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 10:48:40 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 10:49:57 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 10:50:16 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 10:50:18 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 10:50:20 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 10:50:21 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 10:50:24 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 10:50:26 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 10:50:28 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 10:50:31 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 10:50:32 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 10:50:35 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 10:50:36 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 10:51:03 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 10:51:10 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 10:51:41 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 10:53:16 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 10:54:52 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:02:27 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:07:12 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:07:13 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:07:16 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:07:23 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:07:39 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:07:41 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:07:42 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:07:43 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:07:46 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:07:59 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:08:01 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:08:03 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:08:04 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:08:05 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:08:07 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:08:08 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:08:10 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:08:11 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:08:13 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:08:15 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:08:43 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:08:44 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:08:46 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:09:08 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:09:10 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:15:53 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:16:41 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:16:43 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:22:14 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:23:10 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:23:12 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:23:22 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:24:00 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:24:03 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:24:13 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:24:15 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:33:17 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:33:18 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:33:20 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:33:22 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:38:27 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:38:32 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:38:57 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:39:13 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:39:16 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:39:18 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:39:20 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:39:23 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:39:25 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:39:27 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:39:29 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:39:32 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:39:34 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:39:37 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:39:38 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:39:40 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:39:41 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:39:44 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:39:45 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:39:46 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:39:48 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:39:49 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:39:52 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:39:53 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:39:55 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:39:56 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:39:59 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:40:01 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:42:13 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:42:38 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:42:40 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:42:42 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:44:00 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:44:02 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:44:03 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:46:11 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:48:57 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:52:32 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:52:34 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:52:35 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 11:52:36 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 12:16:46 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 12:18:28 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 12:19:34 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-22 12:21:55 --> ErrorException: Undefined variable $intrest
+[Method: GET, Route: Admin/View_payment_dtl/js/vendor/modernizr.min.js]
+in APPPATH/Views/admin/single_customer_payment_vw.php on line 115.
+ 1 APPPATH/Views/admin/single_customer_payment_vw.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intrest', '/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php', 115)
+ 2 SYSTEMPATH/View/View.php(234): include('/home1/syfle1wo/sobhamart.com/app/Views/admin/single_customer_payment_vw.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render('admin/single_customer_payment_vw', [], true)
+ 5 APPPATH/Controllers/Admin.php(2800): view('admin/single_customer_payment_vw', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin->View_payment_dtl('js', 'vendor', 'modernizr.min.js')
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
